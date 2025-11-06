@@ -29,3 +29,40 @@ header{
     flex-wrap: wrap;
 }
 
+.logo h1{
+    margin: 0;
+    font-size: 1.6rem;
+}
+
+.logo p{
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* MENU */
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+}
+nav a{
+    margin-top: 2rem;
+}
+/* RESPONSIVIDADE */
+@media(max-width:768px){
+    header{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    nav ul{
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 100%;
+    }
+    .lista-servicos li{
+        width: 100%;
+    }
+}
